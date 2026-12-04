@@ -14,6 +14,6 @@ python -m pytest -q
 rv scan examples/sample --format json
 ```
 
-Python 3.11+. No runtime dependencies or network calls. Scan only authorized directories. Reports can contain source lines; redact before sharing. See `rv --help` for other options. AI agents: read AGENTS.md.
+Python 3.11+. No runtime dependencies or network calls. Scan only authorized directories. Reports can contain source lines; redact before sharing. See `rv --help` for other options. **AI agent?** Read [AGENTS.md](AGENTS.md).
 
 MIT.
