@@ -1,0 +1,1 @@
+"""Revisjonsvakt — governance-bypass scanner."""
